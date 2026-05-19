@@ -1,0 +1,191 @@
+{
+  "store_info": [
+    {
+      "id": 1,
+      "name": "Urban Haven",
+      "description": "Urban Haven is Nairobi's boutique for curated home décor, artisan textiles, and everyday essentials that celebrate modern African living. Shop consciously, style boldly.",
+      "phone_number": "+254 745 141 904",
+      "tagline": "Curated lifestyle essentials for the modern home",
+      "email": "muthomyevans@gmail.com"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Maasai Shuka Woven Throw",
+      "description": "Authentic hand-loomed throw blanket inspired by traditional Maasai shuka patterns in deep red, navy, and ochre. Woven by artisans in Narok using premium cotton. Drapes beautifully over sofas and beds — a timeless piece of Kenyan craft for the modern home.",
+      "category": "Textiles",
+      "origin": "Narok, Kenya",
+      "price": 3500,
+      "image": "https://cdn.shopify.com/s/files/1/0485/7567/6580/t/35/assets/the-ultimate-guide-to-the-maasai-warrior-shuka-cloth-throw-3--1655764956357_1000x.jpg?v=1655764957",
+      "productType": "textile",
+      "material": "Handwoven cotton",
+      "stock": 18,
+      "sizeNote": "200 × 230 cm"
+    },
+    {
+      "id": 2,
+      "name": "Kikoy Coastal Bed Runner",
+      "description": "Lightweight kikoy bed runner woven on the Kenyan coast in warm sunset tones. 100% cotton with fringed edges. Adds effortless coastal elegance to any bedroom.",
+      "category": "Textiles",
+      "origin": "Mombasa, Kenya",
+      "price": 4200,
+      "image": "https://villagecraftsandjewellery.com/wp-content/uploads/2023/07/8602f8bcd8bc5cc754cb163cfcef43ce.jpg",
+      "productType": "textile",
+      "material": "Handwoven kikoy cotton",
+      "stock": 22,
+      "sizeNote": "60 × 240 cm"
+    },
+    {
+      "id": 3,
+      "name": "Ankara Luxe Cushion Cover",
+      "description": "Bold Ankara-print cushion cover handcrafted by Nairobi tailors. Hidden zip closure, hypoallergenic insert included. Each piece uses a unique fabric cut — no two are identical.",
+      "category": "Textiles",
+      "origin": "Nairobi, Kenya",
+      "price": 2900,
+      "image": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fthf.bing.com%2Fth%2Fid%2FOIP.gMP0fnyyGWRpBbS2vRDpbQHaFj%3Fcb%3Dthfc1falcon%26pid%3DApi&f=1&ipt=11d20344d0771fbf46b95bee1927d5ecc5852f4b63d7cb155caa07f93207692d&ipo=images",
+      "productType": "textile",
+      "material": "Ankara cotton blend",
+      "stock": 30,
+      "sizeNote": "45 × 45 cm"
+    },
+    {
+      "id": 4,
+      "name": "Terracotta Planter",
+      "description": "Handthrown matte terracotta planter with a minimalist silhouette and earthy finish. Made by ceramic artists in Karen, Nairobi. Comes with a matching drainage tray. Perfect for succulents and indoor tropicals.",
+      "category": "Home Décor",
+      "origin": "Karen, Nairobi",
+      "price": 3200,
+      "image": "https://images.unsplash.com/photo-1485955900006-10f4d324d411?auto=format&fit=crop&w=600&h=600&q=80",
+      "productType": "decor",
+      "material": "Terracotta ceramic",
+      "stock": 24,
+      "heightCm": 28,
+      "widthCm": 22
+    },
+    {
+      "id": 5,
+      "name": "Acacia Wall Clock",
+      "description": "Rustic wall clock hand-carved from sustainably sourced acacia wood from the Nakuru highlands. Natural grain finish with brass hands. A warm, organic focal point for any living room or study.",
+      "category": "Home Décor",
+      "origin": "Kenya",
+      "price": 6800,
+      "image": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse2.mm.bing.net%2Fth%2Fid%2FOIP.O67OPgEpvQQAzo6w-3HK7AHaHa%3Fpid%3DApi&f=1&ipt=6a243c7ad886630965a83b2776b2c2b665d8408b4badc6ef938a35ce2662b047&ipo=images",
+      "productType": "decor",
+      "material": "Acacia wood with brass",
+      "stock": 10,
+      "heightCm": 45,
+      "widthCm": 45
+    },
+    {
+      "id": 6,
+      "name": "Linen Table Runner",
+      "description": "Natural linen table runner with hand-stitched Swahili geometric embroidery along the borders. Machine washable. Elevates everyday dining and special occasion tables alike.",
+      "category": "Home Décor",
+      "origin": "Nairobi, Kenya",
+      "price": 2800,
+      "image": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fthfvnext.bing.com%2Fth%2Fid%2FOIP.RAMa9CnnKG27FxLsOH5TOAHaHa%3Fcb%3Dthfvnextfalcon%26pid%3DApi&f=1&ipt=2b372b85ab3b5dbc3cd68179ed2edfb5b6fcbbafe686a0457e582b881b3a8b0e&ipo=images",
+      "productType": "decor",
+      "material": "Natural linen",
+      "stock": 20,
+      "heightCm": 40,
+      "widthCm": 180
+    },
+    {
+      "id": 7,
+      "name": "Savanna Oud Soy Candle",
+      "description": "Luxury soy wax candle blended with oud, African sandalwood, and wild honey. Hand-poured in small batches in Nairobi. Burns cleanly for up to 45 hours with a warm, grounding scent.",
+      "category": "Wellness",
+      "origin": "Nairobi, Kenya",
+      "price": 2400,
+      "image": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse4.mm.bing.net%2Fth%2Fid%2FOIP.mhnatBaYDiEh-b_vuTb7KwHaFj%3Fpid%3DApi&f=1&ipt=7fd0705949efd6797f6884e097b3138afb0f2adfbbfe2147e1ba7cbed306d38e&ipo=images",
+      "productType": "consumable",
+      "stock": 40,
+      "volumeOrWeight": "250 g · ~45 hr burn"
+    },
+    {
+      "id": 8,
+      "name": "Kilifi Baobab Body Oil",
+      "description": "Cold-pressed baobab seed oil blended with lemongrass and ylang ylang essential oils from the Kenyan coast. Deeply moisturising, fast-absorbing, rich in Vitamins A, D, and E. Vegan and cruelty-free.",
+      "category": "Wellness",
+      "origin": "Kilifi, Kenya",
+      "price": 1950,
+      "image": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fthfvnext.bing.com%2Fth%2Fid%2FOIP.mdlSHEHsRk0iwMYXxq8IkAHaJ3%3Fcb%3Dthfvnextfalcon%26pid%3DApi&f=1&ipt=a49943bfcd7a47d7a34c74a73832b4e1e3f86428cb666559aac9678eabb99564&ipo=images",
+      "productType": "consumable",
+      "stock": 28,
+      "volumeOrWeight": "120 ml"
+    },
+    {
+      "id": 9,
+      "name": "Arabica Coffee Scrub",
+      "description": "Organic exfoliating body scrub made from spent Nyeri AA coffee grounds, raw shea butter, and coconut oil. Buffs away dead skin and leaves a subtle roasted coffee scent. Handmade in Nairobi in small batches.",
+      "category": "Wellness",
+      "origin": "Nyeri, Kenya",
+      "price": 2200,
+      "image": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fthf.bing.com%2Fth%2Fid%2FOIP.L1YeuJZzooRRN-577EEGFgHaHa%3Fcb%3Dthfc1falcon%26pid%3DApi&f=1&ipt=3ad9b120772ab01b3a940df2bf82afef9e304e4171984b2e562288ec9b2c3093&ipo=images",
+      "productType": "consumable",
+      "stock": 25,
+      "volumeOrWeight": "300 g"
+    },
+
+    {
+      "id": 10,
+      "name": "Leather Sandals",
+      "description": "Handcrafted open-toe sandals made from full-grain Kenyan leather by Maasai cobblers in Kajiado. Adjustable ankle strap, cushioned insole, and durable rubber sole. Built to last and age beautifully.",
+      "category": "Apparel",
+      "origin": "Kajiado, Kenya",
+      "price": 1400,
+      "image": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fthfvnext.bing.com%2Fth%2Fid%2FOIP.nT2dveC3hZBMVkfkXNC42QHaFj%3Fcb%3Dthfvnextfalcon%26pid%3DApi&f=1&ipt=1dfefe2e558309b3606c8967e8e9ad53d2e05ec6fbb9fb91635a2a9bc2e216bf&ipo=images",
+      "productType": "fashion",
+      "material": "Full-grain Kenyan leather",
+      "stock": 20,
+      "sizeNote": "EU sizes 37-45"
+    },
+    {
+      "id": 11,
+      "name": "Denim Jacket",
+      "description": "Classic oversized denim jacket with embroidered Swahili phrases on the back panels. Designed in Nairobi from heavyweight premium denim. A wearable piece of city culture.",
+      "category": "Apparel",
+      "origin": "Nairobi, Kenya",
+      "price": 1900,
+      "image": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fthfvnext.bing.com%2Fth%2Fid%2FOIP.4uFOJ4k4f48ewNcAh0ZbAgHaJ4%3Fcb%3Dthfvnextfalcon%26pid%3DApi&f=1&ipt=37603fdf75c6743b4c507b217343e1b50245a3656ff2d6b80d59f444474092cb&ipo=images",
+      "productType": "fashion",
+      "material": "Heavyweight premium denim",
+      "stock": 15,
+      "sizeNote": "Available in S, M, L, XL, XXL"
+    },
+    {
+      "id": 12,
+      "name": "Acacia Cheese and Charcuterie Board",
+      "description": "Large serving board hand-cut from sustainably harvested Kenyan acacia. Natural oil finish, food-safe, beautifully grained. Comes with a small acacia spreader knife. Perfect for entertaining guests.",
+      "category": "Kitchen",
+      "origin": "Nakuru, Kenya",
+      "price": 1800,
+      "image": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse2.explicit.bing.net%2Fth%2Fid%2FOIP.9Hx3j02-QbeJ_X5HJqhjTQHaGF%3Fr%3D0%26cb%3Dthfvnextfalcon%26pid%3DApi&f=1&ipt=ad9e3cb7d93a930f82d1a4e3cfe65515c4bfdcf596b79738e190b08eea65f494&ipo=images",
+      "productType": "simple",
+      "stock": 14
+    },
+    {
+      "id": 13,
+      "name": "Swahili Ceramic Mug Set",
+      "description": "Set of 4 handpainted ceramic mugs featuring Swahili proverbs in elegant calligraphy. Dishwasher safe, 350 ml capacity each. A meaningful gift and a beautiful addition to any Kenyan kitchen.",
+      "category": "Kitchen",
+      "origin": "Mombasa, Kenya",
+      "price": 600,
+      "image": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse3.mm.bing.net%2Fth%2Fid%2FOIP.4nPJ8YN0H-NCRzoTeEqLhQHaHa%3Fpid%3DApi&f=1&ipt=5499abd44e13541eed35ac8138827f060267addfc7ba99f1d1c806de2990e4e6&ipo=images",
+      "productType": "simple",
+      "stock": 20
+    },
+    {
+      "id": 14,
+      "name": "Bamboo Serving Tray",
+      "description": "Eco-friendly bamboo tray with carved handles and a food-safe lacquer finish. Grown and crafted in Kiambu. Ideal for breakfast in bed, organising countertops, or serving drinks. Lightweight yet sturdy.",
+      "category": "Kitchen",
+      "origin": "Kenya",
+      "price": 1500,
+      "image": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse2.explicit.bing.net%2Fth%2Fid%2FOIP.dNBQ6zcasBkjzOsogVcSFwHaFL%3Fcb%3Dthfvnextfalcon%26pid%3DApi&f=1&ipt=19ab50a1a4c0cd874f703b6510e96024a9ba33331f0603eb755b9b4085e473d4&ipo=images",
+      "productType": "simple",
+      "stock": 17
+    }
+  ]
+}
