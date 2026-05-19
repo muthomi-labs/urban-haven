@@ -3,7 +3,7 @@ Urban Haven
 > **Curated lifestyle essentials for the modern home.**  
 > A React-based e-commerce storefront celebrating modern African living, built with Kenyan craftsmanship at its heart.
 
-![Urban Haven](https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1200&h=400&q=80)
+![Urban Haven](https://www.urbanhavenliving.com.au/cdn/shop/files/Urban_Haven_Logo-_homepage.png?v=1751433052&width=1920)
 
 ---
 
