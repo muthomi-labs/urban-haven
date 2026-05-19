@@ -231,7 +231,7 @@ The app uses **JSON Server** as a simulated REST API reading from `db.json`.
   "name": "Maasai Shuka Woven Throw",
   "category": "Textiles",
   "origin": "Narok, Kenya",
-  "price": 8500,
+  "price": 3500,
   "stock": 18,
   "productType": "textile",
   "material": "Handwoven cotton",
